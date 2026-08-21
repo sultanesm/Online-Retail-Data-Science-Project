@@ -38,7 +38,7 @@ You can follow the steps below to run the project on your own computer:
 
 **1. Clone the Repository:**
 ```
-git clone https://github.com/esmasultanacerbas/Online-Retail-Data-Science-Project.git
+git clone https://github.com/sultanesm/Online-Retail-Data-Science-Project.git
 cd Online-Retail-Data-Science-Project
 ```
 
